@@ -1,1 +1,1 @@
-# c-programming-practice
+My first GitHub repository for C programming practice.
